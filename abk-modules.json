@@ -136,6 +136,23 @@
       ],
       "author": "xingguangcuican6666",
       "homepage": "https://github.com/xingguangcuican6666/ABK_ABI_PATCH_SUITE"
+    },
+    {
+      "name": "Sailboat Kernel 5.15",
+      "version": "0.84.0",
+      "description": "Backport new features to android13-5.15.",
+      "kind": "module_set",
+      "moduleSetId": "abk_5_15_backport",
+      "repoUrl": "https://github.com/fanziyun/Sailboat_kernel_5.15",
+      "defaultStage": "after_patch",
+      "supportedStages": [
+        "after_patch"
+      ],
+      "recommendedStages": [
+        "after_patch"
+      ],
+      "author": "fanziyun",
+      "homepage": "https://github.com/fanziyun/Sailboat_kernel_5.15"
     }
   ]
 }
