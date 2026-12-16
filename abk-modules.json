@@ -1,55 +1,11 @@
 {
   "name": "ABK 官方模块仓库",
-  "companionApps": [
-    {
-      "extensionId": "sched_power_profile",
-      "packageName": "com.abk.extension.schedpower",
-      "displayName": "ABK Sched Power Extension",
-      "assetName": "abk-sched-power-extension-release.apk",
-      "downloadUrl": "https://github.com/xingguangcuican6666/ABK_SCHED_POWER_MODULE/releases/latest/download/abk-sched-power-extension-release.apk"
-    }
-  ],
+  "companionApps": [],
   "modules": [
     {
-      "name": "ABK Control Module",
-      "version": "0.5.0",
-      "description": "Expose ABK external module metadata and a shared kernel-side control interface.",
-      "kind": "module",
-      "repoUrl": "https://github.com/xingguangcuican6666/ABK_control_module",
-      "defaultStage": "after_patch",
-      "supportedStages": [
-        "after_patch",
-        "before_build"
-      ],
-      "recommendedStages": [
-        "after_patch",
-        "before_build"
-      ],
-      "author": "xingguangcuican6666",
-      "homepage": "https://github.com/xingguangcuican6666/ABK_control_module"
-    },
-    {
-      "name": "[Deprecated] ABK Dirty SELinux Guard",
-      "version": "0.2.0",
-      "description": "Patch and audit dirty SELinux policy grants after ABK source patching.",
-      "kind": "module",
-      "repoUrl": "https://github.com/xingguangcuican6666/ABK_NO_ANYTHING_CAN_CHECK",
-      "defaultStage": "after_patch",
-      "supportedStages": [
-        "after_patch",
-        "before_build"
-      ],
-      "recommendedStages": [
-        "after_patch",
-        "before_build"
-      ],
-      "author": "xingguangcuican6666",
-      "homepage": "https://github.com/xingguangcuican6666/ABK_NO_ANYTHING_CAN_CHECK"
-    },
-    {
       "name": "ABK FIDO Key",
-      "version": "0.1.0",
-      "description": "Kernel-integrated FIDO2 Security Key gadget for ABK builds.",
+      "version": "0.3.1",
+      "description": "USB FIDO2 gadget for NyaSU, KernelSU, BakaSU and SukiSU with ABK Control support.",
       "kind": "module",
       "repoUrl": "https://github.com/xingguangcuican6666/ABK_FIDO_KEY_MODULE",
       "defaultStage": "after_patch",
@@ -62,12 +18,21 @@
         "before_build"
       ],
       "author": "xingguangcuican6666",
-      "homepage": "https://github.com/xingguangcuican6666/ABK_FIDO_KEY_MODULE"
+      "homepage": "https://github.com/xingguangcuican6666/ABK_FIDO_KEY_MODULE",
+      "id": "abk_fido_key",
+      "abkSchema": 1,
+      "abkType": "feature",
+      "abkRoots": [
+        "NyaSU",
+        "Official",
+        "BakaSU",
+        "SukiSU"
+      ]
     },
     {
       "name": "ABK F2FS / Storage Rollback Suite",
-      "version": "0.3.2",
-      "description": "Module-set entry for the pre-generated Android 14 / Linux 6.1 storage rollback bundle covering the supported 93..162 range: UFS rollback, block rollback, optional dm/core + fscrypt rollback, F2FS rollback, and common compatibility fixups.",
+      "version": "0.4.0",
+      "description": "Android 13 / 5.15 and Android 14 / 6.1 storage rollback. Exact month and sublevel must match patchpack.json.",
       "kind": "module_set",
       "moduleSetId": "abk_f2fs_storage_rollback_suite",
       "repoUrl": "https://github.com/xingguangcuican6666/ABK_F2FS_FIX_MODULE",
@@ -81,78 +46,14 @@
       "magiskModuleName": "ABK Storage Runtime Policy",
       "magiskModuleDownloadUrl": "https://raw.githubusercontent.com/xingguangcuican6666/ABK_F2FS_FIX_MODULE/main/files/abk_storage_runtime_policy_module.zip",
       "author": "xingguangcuican6666",
-      "homepage": "https://github.com/xingguangcuican6666/ABK_F2FS_FIX_MODULE"
-    },
-    {
-      "name": "ABK Sched Power Module [Testing]",
-      "version": "0.2.0",
-      "description": "Compile-time scheduler power module with ABK companion extension support for first-boot OOBE and per-app policy editing.",
-      "kind": "module",
-      "repoUrl": "https://github.com/xingguangcuican6666/ABK_SCHED_POWER_MODULE",
-      "defaultStage": "after_patch",
-      "supportedStages": [
-        "after_patch"
-      ],
-      "recommendedStages": [
-        "after_patch"
-      ],
-      "companionAppExtensionId": "sched_power_profile",
-      "companionAppPackage": "com.abk.extension.schedpower",
-      "companionAppAssetName": "abk-sched-power-extension-release.apk",
-      "author": "xingguangcuican6666",
-      "homepage": "https://github.com/xingguangcuican6666/ABK_SCHED_POWER_MODULE"
-    },
-    {
-      "name": "ABKCG Parallel Layer Module [Testing]",
-      "version": "0.3.0",
-      "description": "Provide ABK shadow pids/devices state, fix abkcg2fs mkdir/control-file behavior, and expose a minimal SELinux test policy patch interface.",
-      "kind": "module",
-      "repoUrl": "https://github.com/xingguangcuican6666/abkcg-module-aosp61",
-      "defaultStage": "after_patch",
-      "supportedStages": [
-        "after_patch",
-        "before_build"
-      ],
-      "recommendedStages": [
-        "after_patch",
-        "before_build"
-      ],
-      "author": "xingguangcuican6666",
-      "homepage": "https://github.com/xingguangcuican6666/abkcg-module-aosp61"
-    },
-    {
-      "name": "ABK Linux 7.0.12 bump for Android 14 / Linux 6.1 [Testing]",
-      "version": "0.1.0",
-      "description": "Module-set entry for the pre-generated Android 14 / Linux 6.1 Bump to feat of Linux 7.0.12.",
-      "kind": "module_set",
-      "moduleSetId": "abk_abi_patch_suite",
-      "repoUrl": "https://github.com/xingguangcuican6666/ABK_ABI_PATCH_SUITE",
-      "defaultStage": "after_patch",
-      "supportedStages": [
-        "after_patch"
-      ],
-      "recommendedStages": [
-        "after_patch"
-      ],
-      "author": "xingguangcuican6666",
-      "homepage": "https://github.com/xingguangcuican6666/ABK_ABI_PATCH_SUITE"
-    },
-    {
-      "name": "Sailboat Kernel 5.15",
-      "version": "0.84.0",
-      "description": "Backport new features to android13-5.15.",
-      "kind": "module_set",
-      "moduleSetId": "abk_5_15_backport",
-      "repoUrl": "https://github.com/fanziyun/Sailboat_kernel_5.15",
-      "defaultStage": "after_patch",
-      "supportedStages": [
-        "after_patch"
-      ],
-      "recommendedStages": [
-        "after_patch"
-      ],
-      "author": "fanziyun",
-      "homepage": "https://github.com/fanziyun/Sailboat_kernel_5.15"
+      "homepage": "https://github.com/xingguangcuican6666/ABK_F2FS_FIX_MODULE",
+      "id": "abk_f2fs_storage_rollback_suite",
+      "abkSchema": 1,
+      "abkType": "fix",
+      "abkKernels": [
+        "5.15",
+        "6.1"
+      ]
     }
   ]
 }
